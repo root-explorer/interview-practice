@@ -1,0 +1,16 @@
+{
+  "name": "fullstack-lab",
+  "private": true,
+  "workspaces": ["api-node", "web"],
+  "scripts": {
+    "db:up": "docker compose up -d db",
+    "db:reset": "npm run db:reset -w api-node",
+    "test": "npm test -w api-node && npm test -w web",
+    "test:db": "npm run test:db -w api-node",
+    "test:katas": "npm run test:katas -w api-node",
+    "test:api": "npm run test:api -w api-node",
+    "test:web": "npm test -w web",
+    "dev:api": "npm run dev -w api-node",
+    "dev:web": "npm run dev -w web"
+  }
+}

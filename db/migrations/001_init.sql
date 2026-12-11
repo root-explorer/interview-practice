@@ -1,0 +1,14 @@
+-- Level 1: your first schema. YOU write this file.
+-- Spec: levels/01-basics/SPEC.md, section "1. Schema".
+-- Tests: npm run test:db
+--
+-- Write three tables: venues, slots, bookings.
+-- Hints, not answers:
+--   * ids: bigint GENERATED ALWAYS AS IDENTITY (read why it is preferred over serial)
+--   * timestamps: timestamptz, never timestamp
+--   * every rule in the spec should be a constraint, not just a comment
+--
+-- TODO: CREATE TABLE venues (...);
+-- TODO: CREATE TABLE slots (...);
+-- TODO: CREATE TABLE bookings (...);
+-- TODO: the one index the spec asks for
